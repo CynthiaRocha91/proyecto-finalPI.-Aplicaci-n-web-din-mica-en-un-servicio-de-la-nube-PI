@@ -63,14 +63,14 @@
 
             <button
               class="btn btn-success btn-sm me-2"
-              [routerLink]="['/movies/edit', movie.id]"
+              [routerLink]="['/movies/edit', movie.id!]"
             >
               Editar
             </button>
 
             <button
               class="btn btn-danger btn-sm"
-              (click)="deleteMovie(movie.id)"
+              (click)="deleteMovie(movie.id!)"
             >
               Eliminar
             </button>
